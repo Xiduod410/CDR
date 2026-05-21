@@ -1,0 +1,1 @@
+epoch,train_time,train_loss_sum,recall@20,ndcg,precision,hit_ratio,entity_l2_delta

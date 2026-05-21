@@ -1,0 +1,6 @@
+interact 0
+has-genre 1
+has-year 2
+has-gender 3
+has-age-group 4
+has-occupation 5
